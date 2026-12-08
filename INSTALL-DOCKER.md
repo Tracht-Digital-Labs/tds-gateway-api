@@ -58,6 +58,7 @@ docker compose up -d --force-recreate api
     tds-ext-contact-tickets-pkg/  tds-ext-live-chat-cta-pkg/   tds-ext-website-cms-pkg/
     tds-ext-blog-cms-pkg/         tds-ext-shop-pkg/            tds-ext-cards-pkg/
     tds-ext-analytics-pkg/        tds-ext-referrals-pkg/       tds-ext-opensource-pkg/
+    tds-ext-ai-pkg/
   ```
 
   Sie werden als *named build contexts* ins Image gezogen — kein GitHub-Token,
