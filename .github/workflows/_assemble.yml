@@ -137,6 +137,8 @@ jobs:
         with: { repository: Tracht-Digital-Labs/tds-ext-referrals-pkg, ref: main, token: '${{ secrets.ASSEMBLE_TOKEN }}', path: _src/tds-ext-referrals-pkg }
       - uses: actions/checkout@v5
         with: { repository: Tracht-Digital-Labs/tds-ext-opensource-pkg, ref: main, token: '${{ secrets.ASSEMBLE_TOKEN }}', path: _src/tds-ext-opensource-pkg }
+      - uses: actions/checkout@v5
+        with: { repository: Tracht-Digital-Labs/tds-ext-ai-pkg, ref: main, token: '${{ secrets.ASSEMBLE_TOKEN }}', path: _src/tds-ext-ai-pkg }
 
       - name: Set up PHP
         uses: shivammathur/setup-php@v2
@@ -327,7 +329,8 @@ jobs:
               "cards":        "$(sha _src/tds-ext-cards-pkg)",
               "analytics":    "$(sha _src/tds-ext-analytics-pkg)",
               "referrals":    "$(sha _src/tds-ext-referrals-pkg)",
-              "opensource":   "$(sha _src/tds-ext-opensource-pkg)"
+              "opensource":   "$(sha _src/tds-ext-opensource-pkg)",
+              "ai":           "$(sha _src/tds-ext-ai-pkg)"
             }
           }
           EOF

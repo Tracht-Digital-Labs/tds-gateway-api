@@ -69,6 +69,7 @@ services:
         ext_analytics: ../tds-ext-analytics-pkg
         ext_referrals: ../tds-ext-referrals-pkg
         ext_opensource: ../tds-ext-opensource-pkg
+        ext_ai: ../tds-ext-ai-pkg
     restart: unless-stopped
     depends_on:
       db:
