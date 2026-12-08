@@ -1,0 +1,32 @@
+{
+  "built_at": "2026-12-08T17:51:43Z",
+  "trigger": "workflow_dispatch",
+  "sources": {
+    "gateway":  "9920e322c0672caa9f86ee61cef77b21ec7701e6",
+    "auth":     "eee0ae954d17219eeb8ce7878c4601de62e079ba",
+    "customer": "d38dd58ca412ea44f9adaa22351b1a838e950761",
+    "frontend": "a2dd186d0a18e2205b068bc1174920bf7e7a9605"
+  },
+  "frontend_extensions": {
+    "contract":     "2127f747e58ba83de4300bc8e9c100b59c4dbf62",
+    "time-tracker": "af41cf2995aa3a7b0ac570f7fd8a635e278ea2e2",
+    "customers":    "539cd4812b4b1ae707a57ac0aa206ab590cb6150",
+    "billing":      "363431f7a941a3e961405f1c93cca15c3bf51625",
+    "lexware":      "5699db8e8c76cf67d115d1886d9e102d3cfc4763",
+    "tools":        "43eae2b96425c924f6af01f648de58dd561c16af",
+    "messages":     "eac76a0c7ae98cd5dd4d7ae2ff55afa1f7eaab39",
+    "projects":     "982dca3efb12a81b25fb4b1825a3a2ad31dc19a0",
+    "documents":    "816a8a53808e822363d97b57ba8df61f50847f11",
+    "support-tickets": "508eb671b831efda1f3a30ad6eb3921c3e907c3f",
+    "contact-tickets": "69d2d2e54a0394c77cc9ddb553d7e415a7758e17",
+    "live-chat-cta": "b2f8e2670573ab0a94c0d8c2f2e36b623a6f9839",
+    "website-cms":  "897e9acdb15f9a7cbe3ff5b8328aeebef7b64b13",
+    "blog-cms":     "f2549ffca5e0e6ddeb59fde49898f300975ddbd0",
+    "shop":         "0db8b0b64abe43215e0fe70a782ee864479beedd",
+    "cards":        "709f722cdc6f02ff44c9948c89163c88e8091e81",
+    "analytics":    "3c2631e4d092b517ea0a3e749f72c7a2c0b29383",
+    "referrals":    "ab49086fc19a47d5cd24bd207a75b48831373b78",
+    "opensource":   "7ab531cdb2e6c4c0ca9c8fe8a32757fd7618cea6",
+    "ai":           "f10935bcc8b13a276aa29e79e5722d7f1dc7af05"
+  }
+}
