@@ -34,6 +34,7 @@
 #     --build-context ext_referrals=../tds-ext-referrals-pkg \
 #     --build-context ext_opensource=../tds-ext-opensource-pkg \
 #     --build-context ext_ai=../tds-ext-ai-pkg \
+#     --build-context ext_freelancer_pool=../tds-ext-freelancer-pool-pkg \
 #     -t tds-api .
 #
 # `docker compose up` wires those contexts for you (see docker-compose.yml).
@@ -71,6 +72,7 @@ COPY --from=ext_analytics     . ./tds-ext-analytics-pkg/
 COPY --from=ext_referrals     . ./tds-ext-referrals-pkg/
 COPY --from=ext_opensource    . ./tds-ext-opensource-pkg/
 COPY --from=ext_ai            . ./tds-ext-ai-pkg/
+COPY --from=ext_freelancer_pool . ./tds-ext-freelancer-pool-pkg/
 
 # Prod deps for the gateway + the two prefixed backends, then re-add phinx for
 # those two (they keep it in require-dev, but the running container needs the
