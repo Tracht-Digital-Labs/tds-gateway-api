@@ -1,0 +1,40 @@
+{
+  "name": "tracht-digital-solutions/tds-ext-freelancer-pool",
+  "description": "Freelancer-Pool (backend Module): öffentliche Eintragung und Liste im Panel.",
+  "type": "library",
+  "license": "proprietary",
+  "version": "0.1.1",
+  "require": {
+    "php": ">=8.1",
+    "slim/slim": "^4.13",
+    "tracht-digital-solutions/tds-frontend-contract": "^1.12"
+  },
+  "require-dev": {
+    "php-di/php-di": "^7.0",
+    "phpunit/phpunit": "^10.5",
+    "slim/psr7": "^1.6"
+  },
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/Tracht-Digital-Labs/tds-frontend-contract-pkg"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Tds\\Ext\\FreelancerPool\\": "php/src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tds\\Ext\\FreelancerPool\\Tests\\": "php/tests/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "preferred-install": "dist"
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
