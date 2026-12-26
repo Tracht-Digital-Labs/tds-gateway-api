@@ -1,0 +1,10 @@
+---
+// Dashboard widget: how many sign-ups are still new. `client:visible`, as in
+// every widget: a hidden widget must not fetch on each dashboard load.
+import WidgetBody from "../islands/WidgetBody.tsx";
+---
+
+<article class="tds-widget">
+  <h3 class="tds-widget__title">Neue Freelancer</h3>
+  <WidgetBody client:visible />
+</article>

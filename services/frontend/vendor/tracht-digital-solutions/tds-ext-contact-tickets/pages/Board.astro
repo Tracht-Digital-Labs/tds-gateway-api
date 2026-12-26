@@ -1,0 +1,13 @@
+---
+// One board for support tickets and contact requests. It lives in this package
+// because only the admin panel composes it; the ticket extension is also part of
+// the customer portal.
+import KanbanBoard from "../islands/KanbanBoard.tsx";
+---
+
+<section class="tds-page">
+  <div class="tds-page__head">
+    <h1 class="tds-page__title">Board</h1>
+  </div>
+  <KanbanBoard client:load />
+</section>
