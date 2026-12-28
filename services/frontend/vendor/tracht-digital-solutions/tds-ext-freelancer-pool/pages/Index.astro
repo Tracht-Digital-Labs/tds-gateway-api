@@ -1,0 +1,11 @@
+---
+// The pool's page, injected through the manifest's route slot.
+import PoolList from "../islands/PoolList.tsx";
+---
+
+<section class="tds-page">
+  <div class="tds-page__head">
+    <h1 class="tds-page__title">Freelancer-Pool</h1>
+  </div>
+  <PoolList client:load />
+</section>

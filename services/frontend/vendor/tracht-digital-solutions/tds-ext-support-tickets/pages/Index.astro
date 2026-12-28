@@ -1,0 +1,17 @@
+---
+// Tickets page, injected into the host build via the manifest's route slot.
+// One route, two products: the customer portal shows the active company's
+// tickets, the admin panel every ticket. The admin panel used to get the
+// portal board too, whose routes answer nothing without an active company.
+import AdminTicketBoard from "../islands/AdminTicketBoard.tsx";
+import TicketBoard from "../islands/TicketBoard.tsx";
+
+const portal = (import.meta.env.PUBLIC_FRONTEND_TARGET as string | undefined) === "customer";
+---
+
+<section class="tds-page">
+  <div class="tds-page__head">
+    <h1 class="tds-page__title">Support-Tickets</h1>
+  </div>
+  {portal ? <TicketBoard client:load /> : <AdminTicketBoard client:load />}
+</section>
