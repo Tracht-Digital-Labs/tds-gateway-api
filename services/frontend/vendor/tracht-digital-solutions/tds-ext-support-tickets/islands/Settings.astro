@@ -1,0 +1,11 @@
+---
+// Support-tickets settings section, rendered by the base Einstellungen host via
+// virtual:frontend-settings. The status-registry editor lives on the Tickets page.
+import TicketSettingsTabs from "./TicketSettingsTabs.tsx";
+// HYDRATION: `client:visible`, not `client:load`. /einstellungen shows one
+// section at a time; a section nobody opens must not fetch its settings.
+---
+
+<div class="tds-settings-section__body">
+  <TicketSettingsTabs client:visible />
+</div>
