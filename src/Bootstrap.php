@@ -17,6 +17,7 @@ use Tds\ApiGateway\Dispatch\InProcessDispatcher;
 use Tds\ApiGateway\Http\CorsMiddleware;
 use Tds\ApiGateway\Http\CurlProxyClient;
 use Tds\ApiGateway\Http\RobotsTagMiddleware;
+use Tds\ApiGateway\Support\AfterResponse;
 use Tds\ApiGateway\Support\Logger;
 use Tds\ApiGateway\Support\MigrationRunner;
 
@@ -171,6 +172,19 @@ final class Bootstrap
         );
 
         return $app;
+    }
+
+    /** Scheduled work after the response (in-process mode only), see {@see AfterResponse}. */
+    public static function afterResponse(App $app, string $rootDir, string $path): void
+    {
+        $c = $app->getContainer();
+        if (!$c instanceof Container || !in_array(InProcessDispatcher::class, $c->getKnownEntryNames(), true)) {
+            return; // proxy mode
+        }
+        $service = $c->get(ServiceRegistry::class)->default();
+        if ($service !== null) {
+            (new AfterResponse($c->get(InProcessDispatcher::class), $service->prefix, $rootDir . '/var'))->run($path);
+        }
     }
 
     /**
