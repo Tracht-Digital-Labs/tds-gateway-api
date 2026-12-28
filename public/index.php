@@ -13,3 +13,6 @@ $app = Bootstrap::createApp(dirname(__DIR__));
 Bootstrap::autoMigrate(dirname(__DIR__));
 
 $app->run();
+
+// The visitor has their answer; now the work the backend does by itself.
+Bootstrap::afterResponse($app, dirname(__DIR__), (string) parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH));

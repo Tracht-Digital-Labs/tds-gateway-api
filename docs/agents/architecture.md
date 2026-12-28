@@ -33,6 +33,11 @@ Default `inprocess`. Both modes share the routing table and the gateway's only o
 - The dispatcher takes an **injectable app resolver** (`callable(dir, fqcn): App`), so tests use a fake
   app and `.env` without sibling repos.
 
+- **Scheduled work:** after answering, `public/index.php` calls `Support\AfterResponse`. At most once a
+  minute it dispatches a fresh internal `POST /jobs/tick` to the frontend service, which runs whatever is due.
+  It must go through the dispatcher (only there does the service see its `.env`) and never reuse the visitor's
+  request. Without `fastcgi_finish_request` it does nothing. A quiet API needs an outside caller on `/jobs/tick`.
+
 ## Proxy mode (`GATEWAY_MODE=proxy`)
 
 - `Action\ProxyAction` relays via `Http\ProxyClientInterface` (cURL) and mirrors the response.
